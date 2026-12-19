@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无限欢迎来到暗黑童话世界图南_暗黑童话宇宙设定_图南暗黑世界</title>
+<meta name="description" content="无限欢迎来到暗黑童话世界图南品牌官网，收录暗黑童话宇宙五大国度设定、人物档案与读者共创指南，呈现安全浏览与互动体验。">
+<meta name="keywords" content="无限欢迎来到暗黑童话世界图南,暗黑童话宇宙设定,图南暗黑世界,暗黑童话人物档案,暗黑童话共创">
+<link rel="canonical" href="https://www.tunan-darktale.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="无限欢迎来到暗黑童话世界图南">
+<meta property="og:description" content="无限欢迎来到暗黑童话世界图南品牌官网，收录暗黑童话宇宙五大国度设定、人物档案与读者共创指南。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "图南·暗黑童话世界",
+  "alternateName": "无限欢迎来到暗黑童话世界图南",
+  "url": "https://www.tunan-darktale.example/",
+  "description": "无限欢迎来到暗黑童话世界图南是一个以东方暗黑童话为核心的内容品牌，提供世界观设定、人物档案与创作者共创计划。",
+  "foundingDate": "2019-09-01",
+  "sameAs": ["https://example.com/tunan", "https://example.com/darktale"],
+  "author": {
+    "@type": "Person",
+    "name": "图南工作室"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#12141c;
+  --ink-2:#1b1e2a;
+  --ink-3:#242838;
+  --paper:#e8e4dc;
+  --deep:#0d0f16;
+  --brand:#8a4fe0;
+  --brand-2:#c492ff;
+  --accent:#e0a83c;
+  --accent-2:#2ec4b6;
+  --crimson:#c0392b;
+  --line:rgba(232,228,220,.14);
+  --txt:#e8e4dc;
+  --txt-dim:#b6b3ac;
+  --radius:14px;
+  --shadow:0 18px 40px rgba(0,0,0,.45);
+  --max:1180px;
+  --t:.28s cubic-bezier(.2,.7,.3,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:
+    radial-gradient(1100px 620px at 78% -8%, rgba(138,79,224,.26), transparent 62%),
+    radial-gradient(900px 560px at 6% 12%, rgba(46,196,182,.14), transparent 60%),
+    var(--deep);
+  color:var(--txt);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  backdrop-filter:blur(14px);
+  background:rgba(13,15,22,.78);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;gap:1rem;padding:.8rem 0;min-height:66px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.06em;font-size:1.05rem;white-space:nowrap}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#12091f;font-weight:900;font-size:.95rem;
+  box-shadow:0 0 0 1px rgba(255,255,255,.18) inset;
+}
+.logo .mark em{font-style:normal}
+.logo span{color:var(--brand-2)}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  padding:.5rem .78rem;border-radius:999px;font-size:.92rem;color:var(--txt-dim);
+  transition:color var(--t),background var(--t),transform var(--t);
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:#fff;background:rgba(138,79,224,.24)}
+.nav-links a.active{color:#fff;background:linear-gradient(135deg,rgba(138,79,224,.55),rgba(224,168,60,.28))}
+.nav-toggle{
+  display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;margin-left:auto;
+}
+.nav-toggle i{display:block;width:18px;height:2px;background:var(--txt);border-radius:2px;transition:var(--t)}
+.nav-toggle.open i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle.open i:nth-child(2){opacity:0}
+.nav-toggle.open i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ===== hero ===== */
+.hero{position:relative;padding:clamp(3rem,7vw,6rem) 0 clamp(2.6rem,5vw,4.4rem);overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 380px at 20% 30%,rgba(192,57,43,.20),transparent 65%),radial-gradient(620px 420px at 82% 62%,rgba(46,196,182,.16),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.55rem;font-size:.78rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--accent-2);
+  border:1px solid rgba(46,196,182,.4);border-radius:999px;padding:.32rem .9rem;margin-bottom:1.1rem;
+}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 12px var(--accent-2)}
+h1{
+  font-size:clamp(1.95rem,4.6vw,3.35rem);line-height:1.22;margin:.2rem 0 1.1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+h1 .hl{
+  background:linear-gradient(100deg,var(--brand-2),var(--accent) 55%,var(--accent-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--txt-dim);font-size:clamp(.98rem,1.5vw,1.1rem);max-width:44ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.82rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.96rem;transition:transform var(--t),box-shadow var(--t),background var(--t),color var(--t);
+  border:1px solid transparent;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#6b32c9);color:#fff;box-shadow:0 12px 28px rgba(138,79,224,.36)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 34px rgba(138,79,224,.48)}
+.btn-ghost{border-color:var(--line);color:var(--txt);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.stat b{display:block;font-size:1.5rem;color:#fff;font-weight:800;line-height:1.2}
+.stat span{font-size:.82rem;color:var(--txt-dim)}
+.hero-art{position:relative}
+.hero-art img{
+  width:100%;border-radius:20px;border:1px solid var(--line);
+  box-shadow:var(--shadow);filter:saturate(1.05) contrast(1.04);
+  transition:transform .6s cubic-bezier(.2,.7,.3,1);
+}
+.hero-art:hover img{transform:scale(1.02) rotate(-.4deg)}
+.hero-art .badge{
+  position:absolute;left:-.6rem;bottom:1.4rem;background:rgba(18,20,28,.86);
+  border:1px solid var(--line);border-radius:12px;padding:.7rem 1rem;backdrop-filter:blur(10px);
+  font-size:.8rem;color:var(--txt-dim);box-shadow:var(--shadow);
+}
+.hero-art .badge b{color:var(--accent);display:block;font-size:.95rem}
+
+/* ===== sections ===== */
+section{padding:clamp(2.8rem,6vw,4.8rem) 0;position:relative}
+.sec-head{max-width:62ch;margin-bottom:clamp(1.6rem,3vw,2.4rem)}
+.sec-head .kicker{font-size:.78rem;letter-spacing:.24em;color:var(--brand-2);text-transform:uppercase;display:block;margin-bottom:.5rem}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.3;margin:0 0 .7rem;font-weight:800}
+.sec-head p{color:var(--txt-dim);margin:0;font-size:.98rem}
+.divider{height:1px;background:linear-gradient(90deg,transparent,var(--line) 18%,var(--line) 82%,transparent)}
+
+/* world cards */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:linear-gradient(180deg,rgba(36,40,56,.82),rgba(27,30,42,.72));
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  transition:transform var(--t),border-color var(--t),box-shadow var(--t);
+  position:relative;overflow:hidden;
+}
+.card::after{
+  content:"";position:absolute;inset:auto -30% -70% auto;width:200px;height:200px;
+  background:radial-gradient(circle,rgba(138,79,224,.30),transparent 70%);opacity:0;transition:opacity var(--t);
+}
+.card:hover{transform:translateY(-5px);border-color:rgba(192,146,255,.55);box-shadow:0 20px 38px rgba(0,0,0,.42)}
+.card:hover::after{opacity:1}
+.card .idx{
+  font-size:.72rem;letter-spacing:.18em;color:var(--accent);
+  display:inline-block;padding:.16rem .6rem;border:1px solid rgba(224,168,60,.42);border-radius:999px;margin-bottom:.75rem;
+}
+.card h3{margin:.1rem 0 .55rem;font-size:1.08rem;font-weight:800;color:#fff}
+.card p{margin:0;color:var(--txt-dim);font-size:.92rem}
+.card .meta{margin-top:.9rem;font-size:.78rem;color:var(--brand-2);letter-spacing:.04em}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);font-size:.86rem;color:var(--txt-dim);
+  transition:all var(--t);background:rgba(255,255,255,.03);
+}
+.chip:hover{color:#fff;border-color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--brand),#6b32c9);color:#fff;border-color:transparent}
+.search-box{position:relative;margin-left:auto;min-width:220px;flex:1 1 220px;max-width:320px}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.3rem;border-radius:999px;border:1px solid var(--line);
+  background:rgba(255,255,255,.04);color:var(--txt);font-size:.9rem;transition:border-color var(--t),background var(--t);
+}
+.search-box input:focus{border-color:var(--brand-2);background:rgba(138,79,224,.12);outline:none}
+.search-box::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--txt-dim);font-size:1.05rem;pointer-events:none;
+}
+.filter-status{font-size:.84rem;color:var(--accent-2);margin:.2rem 0 1.1rem;min-height:1.3em}
+
+/* timeline / news */
+.news-list{display:grid;gap:1rem}
+.news{
+  display:grid;grid-template-columns:120px 1fr auto;gap:1.2rem;align-items:center;
+  padding:1.15rem 1.3rem;border:1px solid var(--line);border-radius:var(--radius);
+  background:rgba(27,30,42,.6);transition:border-color var(--t),transform var(--t),background var(--t);
+}
+.news:hover{border-color:rgba(46,196,182,.5);transform:translateX(4px);background:rgba(36,40,56,.85)}
+.news .date{color:var(--accent-2);font-size:.84rem;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.news h3{margin:0 0 .3rem;font-size:1rem;color:#fff}
+.news p{margin:0;font-size:.9rem;color:var(--txt-dim)}
+.news .tag{font-size:.74rem;padding:.2rem .65rem;border-radius:999px;background:rgba(138,79,224,.22);color:var(--brand-2);white-space:nowrap}
+
+/* editors / character gallery */
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.person{
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:rgba(27,30,42,.7);
+  transition:transform var(--t),border-color var(--t);
+}
+.person:hover{transform:translateY(-6px);border-color:rgba(224,168,60,.55)}
+.person .thumb{aspect-ratio:4/5;overflow:hidden;background:var(--ink-3)}
+.person .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.3,1)}
+.person:hover .thumb img{transform:scale(1.07)}
+.person .body{padding:.9rem 1rem 1.05rem}
+.person h3{margin:0 0 .25rem;font-size:.98rem;color:#fff}
+.person .role{font-size:.8rem;color:var(--accent);letter-spacing:.04em}
+.person p{margin:.5rem 0 .8rem;font-size:.86rem;color:var(--txt-dim)}
+.person .row{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.mini-btn{
+  font-size:.78rem;padding:.34rem .72rem;border-radius:999px;border:1px solid var(--line);
+  color:var(--txt-dim);transition:all var(--t);
+}
+.mini-btn:hover{color:#fff;border-color:var(--brand-2);background:rgba(138,79,224,.22)}
+.mini-btn.on{color:#fff;background:linear-gradient(135deg,var(--accent),#b9822a);border-color:transparent}
+.like-count{font-size:.78rem;color:var(--accent-2);font-variant-numeric:tabular-nums}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{
+  border:1px solid var(--line);border-radius:12px;background:rgba(27,30,42,.6);
+  padding:.2rem 1.1rem;transition:border-color var(--t),background var(--t);
+}
+.faq details[open]{border-color:rgba(192,146,255,.5);background:rgba(36,40,56,.85)}
+.faq summary{
+  cursor:pointer;list-style:none;padding:.9rem 0;font-weight:700;font-size:.98rem;color:#fff;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-size:1.1rem;transition:transform var(--t)}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:0 0 1rem;color:var(--txt-dim);font-size:.92rem}
+
+/* guide */
+.guide{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.guide .frame{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.guide .frame img{width:100%}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.8rem}
+.checklist li{display:flex;gap:.75rem;align-items:flex-start;font-size:.94rem;color:var(--txt-dim)}
+.checklist li::before{
+  content:"✦";color:var(--accent);flex:0 0 auto;line-height:1.85;
+}
+.checklist strong{color:#fff}
+
+/* CTA */
+.cta{
+  border-radius:22px;border:1px solid rgba(192,146,255,.34);
+  background:linear-gradient(135deg,rgba(138,79,224,.28),rgba(46,196,182,.14) 60%,rgba(224,168,60,.16));
+  padding:clamp(1.8rem,4vw,3rem);text-align:center;position:relative;overflow:hidden;
+}
+.cta::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 260px at 50% 0%,rgba(255,255,255,.10),transparent 70%);pointer-events:none;
+}
+.cta h2{margin-bottom:.7rem}
+.cta p{color:var(--txt-dim);max-width:60ch;margin:0 auto 1.5rem}
+.cta .hero-actions{justify-content:center;margin-bottom:0}
+
+/* footer */
+.site-footer{border-top:1px solid var(--line);background:rgba(13,15,22,.86);padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;margin-bottom:1.8rem}
+.foot-grid h4{margin:0 0 .8rem;font-size:.9rem;color:#fff;letter-spacing:.06em}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.foot-grid a{font-size:.88rem;color:var(--txt-dim);transition:color var(--t)}
+.foot-grid a:hover{color:var(--brand-2)}
+.foot-about p{font-size:.88rem;color:var(--txt-dim);margin:.7rem 0 0;max-width:38ch}
+.foot-bottom{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:1.1rem;font-size:.8rem;color:var(--txt-dim)}
+
+/* toast & modal & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(36,40,56,.96);border:1px solid rgba(192,146,255,.5);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity var(--t),transform var(--t);z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(6,7,12,.72);backdrop-filter:blur(6px);
+  display:none;place-items:center;z-index:130;padding:1.2rem;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  width:min(100%,560px);background:linear-gradient(180deg,var(--ink-3),var(--ink-2));
+  border:1px solid rgba(192,146,255,.36);border-radius:18px;padding:1.6rem;
+  box-shadow:var(--shadow);position:relative;max-height:86vh;overflow:auto;
+}
+.modal h3{margin:.1rem 0 .6rem;font-size:1.15rem;color:#fff}
+.modal p{color:var(--txt-dim);font-size:.92rem;margin:0 0 1rem}
+.modal label{display:block;font-size:.84rem;color:var(--txt-dim);margin:.7rem 0 .3rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.66rem .85rem;border-radius:10px;border:1px solid var(--line);
+  background:rgba(255,255,255,.05);color:var(--txt);font-size:.9rem;font-family:inherit;
+}
+.modal textarea{min-height:96px;resize:vertical}
+.modal input:focus,.modal textarea:focus,.modal select:focus{outline:none;border-color:var(--brand-2);background:rgba(138,79,224,.12)}
+.modal .modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+.modal-close{position:absolute;right:.9rem;top:.8rem;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);color:var(--txt-dim);display:grid;place-items:center;transition:var(--t)}
+.modal-close:hover{color:#fff;border-color:var(--accent);transform:rotate(90deg)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:14px;
+  background:linear-gradient(135deg,var(--brand),#6b32c9);color:#fff;display:grid;place-items:center;
+  box-shadow:0 12px 26px rgba(138,79,224,.4);opacity:0;pointer-events:none;transition:opacity var(--t),transform var(--t);z-index:110;
+  font-size:1.05rem;
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.back-top:hover{transform:translateY(-3px)}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-art{order:-1}
+  h1{font-size:clamp(1.8rem,5.4vw,2.6rem)}
+}
+@media (max-width:720px){
+  .nav-toggle{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:.2rem;
+    background:rgba(18,20,28,.98);border-bottom:1px solid var(--line);
+    padding:.8rem 1.2rem 1.1rem;display:none;margin-left:0;
+    box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex;animation:drop .26s ease}
+  @keyframes drop{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+  .nav-links a{padding:.62rem .8rem;font-size:.95rem}
+  .grid-3,.grid-4,.grid-2{grid-template-columns:1fr}
+  .people{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr;gap:.5rem}
+  .news .date{order:-1}
+  .guide{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.2rem}
+  section{padding:2.4rem 0}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{margin-left:0;max-width:none}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:420px){
+  .foot-grid{grid-template-columns:1fr}
+  .logo{font-size:.95rem}
+  .hero-art .badge{left:0;bottom:.8rem;font-size:.74rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="图南暗黑童话世界首页">
+      <span class="mark"><em>图</em></span>
+      无限欢迎来到<span>暗黑童话世界图南</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#world">世界设定</a>
+      <a href="#characters">人物档案</a>
+      <a href="#news">图南要闻</a>
+      <a href="#guide">共创指南</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">图南工坊 · 暗黑童话宇宙</span>
+        <h1 id="hero-title">无限欢迎来到<span class="hl">暗黑童话世界图南</span></h1>
+        <p class="lead">这里没有天真甜腻的睡前故事，只有被夜色反复擦洗过的寓言。图南把旧童话拆解、重铸，再以东方笔法重新缝合，让每一位走进来的人，都能在纸页的裂隙里认出一段属于自己的童年回声。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#world">进入世界设定 →</a>
+          <a class="btn btn-ghost" href="#join">申请共创席位</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>5</b><span>暗黑童话国度</span></div>
+          <div class="stat"><b>128</b><span>已落档人物编号</span></div>
+          <div class="stat"><b>2019</b><span>图南工坊创立年</span></div>
+          <div class="stat"><b>限18+</b><span>阅读建议年龄</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70"
+             alt="暗黑童话世界图南的夜色山脊与发光星轨，象征童话世界的入口" width="900" height="640" loading="eager">
+        <div class="badge">
+          <b>图南·雾锁岭</b>
+          第一位来访者推开木门时，天光正好熄了半寸。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <section id="world" class="reveal" aria-labelledby="world-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">World Archive</span>
+        <h2 id="world-title">暗黑童话世界的五大国度</h2>
+        <p>无限欢迎来到暗黑童话世界图南并非单一故事，而是一套相互咬合的寓言体系。五个国度共享同一条河流与同一种月光，却各自守着一套残酷而自洽的秩序。以下为公开设定档，可按标签筛选阅读。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chipGroup" role="group" aria-label="按题材筛选国度">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="night" aria-pressed="false">夜色</button>
+          <button class="chip" data-filter="mirror" aria-pressed="false">镜面</button>
+          <button class="chip" data-filter="forest" aria-pressed="false">密林</button>
+          <button class="chip" data-filter="clock" aria-pressed="false">钟表</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索国度、人物或关键词…" aria-label="搜索暗黑童话世界设定">
+        </div>
+      </div>
+      <p class="filter-status" id="filterStatus" role="status" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="worldGrid">
+        <article class="card" data-tags="night mirror">
+          <span class="idx">NO.01</span>
+          <h3>雾锁岭 · 熄灯者的山谷</h3>
+          <p>每年冬至，岭上所有的灯必须在天亮前熄灭。传说熄灯是为了让“迟到的孩子”辨认回家方向，凡私自留灯者，会被记录进雾中名册。图南最早的设定手稿便诞生于此，字迹仍带着煤油灯的焦痕。</p>
+          <div class="meta">关键词：熄灯仪式 · 雾中名册 · 归途</div>
+        </article>
+        <article class="card" data-tags="mirror clock">
+          <span class="idx">NO.02</span>
+          <h3>反镜城 · 说真话的玻璃监狱</h3>
+          <p>镜面城的每一块玻璃都能照出人最不愿承认的念头，因此城中居民习惯用手帕遮眼行走。入城者须交出一句谎言作为门票，交不出的人，会在镜中永远停留于说谎的那一秒。</p>
+          <div class="meta">关键词：镜面审判 · 谎言门票 · 玻璃狱</div>
+        </article>
+        <article class="card" data-tags="forest">
+          <span class="idx">NO.03</span>
+          <h3>荆棘原 · 会记仇的草木</h3>
+          <p>荆棘原的枝条有记忆，谁曾折断它，它便追着谁的脚印生长。原上住着一位终生修补篱笆的老妇，她用断枝编筐，筐里装的不是果实，而是被人遗忘的约定。</p>
+          <div class="meta">关键词：记忆荆棘 · 约定之筐 · 补篱人</div>
+        </article>
+        <article class="card" data-tags="clock night">
+          <span class="idx">NO.04</span>
+          <h3>无指针钟镇 · 时间的黑市</h3>
+          <p>镇上的钟统一没有指针，居民靠心跳计价。有人用一整个夏天的午后换来半句答案，也有人把童年典当给钟楼，只为了忘掉一段刺耳的笑声。</p>
+          <div class="meta">关键词：时间黑市 · 心跳计价 · 钟楼</div>
+        </article>
+        <article class="card" data-tags="night forest">
+          <span class="idx">NO.05</span>
+          <h3>长夜渡口 · 摆渡人的名字</h3>
+          <p>渡口只在雨夜开渡，船夫不收银钱，只收名字。每个登船的人需要在纸片上写下自己最想丢掉的一个称呼，落水之后，那个称呼便再无人叫得出口。</p>
+          <div class="meta">关键词：雨夜渡船 · 名字交易 · 长夜</div>
+        </article>
+        <article class="card" data-tags="mirror forest clock">
+          <span class="idx">NO.06</span>
+          <h3>零灯书阁 · 未完成的童话</h3>
+          <p>书阁收纳所有写到一半便被放弃的童话。它们会在夜里自行续笔，编造出一个又一个并不存在的结局。管理员是个只肯用铅笔说话的少年，橡皮擦痕是他唯一的签名。</p>
+          <div class="meta">关键词：残稿 · 自续笔 · 铅笔管理员</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <section id="characters" class="reveal" aria-labelledby="ch-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Character Dossiers</span>
+        <h2 id="ch-title">人物档案：站在图南暗黑世界边缘的六个人</h2>
+        <p>他们并不都是主角，有些人甚至从未在正文中出现名字。但在图南的档案库里，每一个编号都对应一段被反复重写的命运，你可以点赞、收藏，也可以把档案复制给同好。</p>
+      </div>
+      <div class="people" id="peopleGrid">
+        <article class="person">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=500&q=70" alt="雾锁岭熄灯者角色的侧影剪影，背景是暗色雾气" loading="lazy" width="500" height="625">
+          </div>
+          <div class="body">
+            <h3>熄灯人·温砚</h3>
+            <span class="role">雾锁岭 · 编号 07</span>
+            <p>负责每年冬至熄灭岭上最后一盏灯。他记得每一个走失孩子的鞋码，却记不住自己的姓氏。</p>
+            <div class="row">
+              <button class="mini-btn like-btn" data-likes="46">♡ 46</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="person">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=500&q=70" alt="反镜城的镜面长廊角色肖像，冷色反光玻璃" loading="lazy" width="500" height="625">
+          </div>
+          <div class="body">
+            <h3>镜匠·阮昭</h3>
+            <span class="role">反镜城 · 编号 23</span>
+            <p>城中唯一不遮眼行走的人。她替人打磨镜片，也替人掩埋说过的谎，收费是一句真话。</p>
+            <div class="row">
+              <button class="mini-btn like-btn" data-likes="58">♡ 58</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="person">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=500&q=70" alt="荆棘原上的密林与补篱人角色的背影" loading="lazy" width="500" height="625">
+          </div>
+          <div class="body">
+            <h3>补篱人·老阿禾</h3>
+            <span class="role">荆棘原 · 编号 41</span>
+            <p>用断枝编筐的老妇，筐中盛放被遗忘的约定。她从不劝人守信，只劝人别忘了自己许过什么。</p>
+            <div class="row">
+              <button class="mini-btn like-btn" data-likes="72">♡ 72</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="person">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=500&q=70" alt="无指针钟镇的钟楼与角色剪影，暗色调夜景" loading="lazy" width="500" height="625">
+          </div>
+          <div class="body">
+            <h3>钟贩·祁无</h3>
+            <span class="role">无指针钟镇 · 编号 68</span>
+            <p>经营时间黑市的年轻摊主，货架上摆着各式午后与童年。他自己却早已把时间挥霍殆尽。</p>
+            <div class="row">
+              <button class="mini-btn like-btn" data-likes="39">♡ 39</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="person">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=500&q=70" alt="长夜渡口的雨夜水面与摆渡人小船" loading="lazy" width="500" height="625">
+          </div>
+          <div class="body">
+            <h3>摆渡人·无称</h3>
+            <span class="role">长夜渡口 · 编号 92</span>
+            <p>雨夜开船，只收名字。没人知道他在纸上还留着几个没被水洗掉的称呼。</p>
+            <div class="row">
+              <button class="mini-btn like-btn" data-likes="85">♡ 85</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="person">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=500&q=70" alt="零灯书阁的藏书与铅笔管理员角色，微微昏暗的暖光" loading="lazy" width="500" height="625">
+          </div>
+          <div class="body">
+            <h3>铅笔管理员·小满</h3>
+            <span class="role">零灯书阁 · 编号 108</span>
+            <p>只用铅笔说话的少年，替所有半途而废的童话续写结局，再悄悄擦掉自己写过的那一行。</p>
+            <div class="row">
+              <button class="mini-btn like-btn" data-likes="64">♡ 64</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem;font-size:.88rem;color:var(--txt-dim)">档案内容会随图南暗黑童话世界的设定迭代持续补充，部分角色在不同国度之间以同源身份出现，编号可交叉检索。</p>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <section id="news" class="reveal" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Latest Notes</span>
+        <h2 id="news-title">图南要闻与创作日志</h2>
+        <p>关于无限欢迎来到暗黑童话世界图南的最新动态、设定补遗与线下活动，均在此处归档。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <span class="date">2026.11.28</span>
+          <div>
+            <h3>第五卷《长夜渡口》设定补遗发布</h3>
+            <p>本次补遗公开了雨夜渡船的三条隐性规则，并首次给出“名字交易”的兑换比率表，解释了为何有人愿意用一个称呼换一次回头。</p>
+          </div>
+          <span class="tag">设定补遗</span>
+        </article>
+        <article class="news">
+          <span class="date">2026.11.09</span>
+          <div>
+            <h3>图南暗黑童话线下朗读会·冬夜场开放预约</h3>
+            <p>冬夜场将以“熄灯前的最后一盏灯”为主题，现场朗读《雾锁岭》第三章未公开段落，并邀请两位共创作者对谈。</p>
+          </div>
+          <span class="tag">线下活动</span>
+        </article>
+        <article class="news">
+          <span class="date">2026.10.21</span>
+          <div>
+            <h3>人物档案编号 108 至 128 完成入库</h3>
+            <p>新入库角色以“零灯书阁”与“反镜城”两处国度为主，档案页已开放点赞与收藏功能，方便读者标记自己的偏好。</p>
+          </div>
+          <span class="tag">档案更新</span>
+        </article>
+        <article class="news">
+          <span class="date">2026.09.30</span>
+          <div>
+            <h3>图南工坊六周年：一张被折了六次的世界地图</h3>
+            <p>周年纪念册收录了五年间的废稿、边角人物名与失传的国度名称，讲述图南暗黑世界从一支笔到一座宇宙的全过程。</p>
+          </div>
+          <span class="tag">周年纪念</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <section id="guide" class="reveal" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="guide">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70"
+               alt="图南暗黑童话世界共创指南配图，深色密林中一束斜射的天光" loading="lazy" width="900" height="600">
+        </div>
+        <div>
+          <div class="sec-head" style="margin-bottom:1.2rem">
+            <span class="kicker">Creator Guide</span>
+            <h2 id="guide-title">如何共同书写图南暗黑世界</h2>
+            <p>我们欢迎新的童话被拆开、被怀疑、被重新讲述。入世之前，请先读完这份共创约定。</p>
+          </div>
+          <ul class="checklist">
+            <li><strong>先读设定再落笔</strong>：五个国度共享同一条河流与同一种月光，新故事需避免与既有秩序冲突。</li>
+            <li><strong>保持黑暗但不血腥</strong>：图南的暗，是寓言意义上的暗，不是猎奇的暗。请谨慎处理暴力细节。</li>
+            <li><strong>给角色留一个不完美的缺口</strong>：他们可以有私心、软弱与迟到的犹豫，这比完美更贴近图南的气质。</li>
+            <li><strong>提交时附带一句话设定卡</strong>：用不超过三十字概括你笔下的国度或角色，方便归档与检索。</li>
+            <li><strong>署名与版权</strong>：投稿经采用后可选择保留笔名署名，图南仅在作品展示与档案检索中使用。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <section id="faq" class="reveal" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Questions</span>
+        <h2 id="faq-title">关于无限欢迎来到暗黑童话世界图南的常见疑问</h2>
+        <p>点击问题即可展开答案，若仍未解答，可通过下方入口与我们联系。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>图南暗黑童话世界适合什么年龄的读者？</summary>
+          <p>我们建议十八岁以上读者阅读。这里的暗黑并非血腥恐怖，而是指向童年记忆、承诺与恐惧的寓言式表达。部分章节涉及孤独、失去与自我怀疑等主题，青少年读者请在家长或老师陪同下阅读。</p>
+        </details>
+        <details>
+          <summary>“无限欢迎来到暗黑童话世界图南”是一本书还是一个系列？</summary>
+          <p>它既是一句反复出现在每个国度入口的欢迎辞，也是整套暗黑童话宇宙的名字。目前包含《雾锁岭》《反镜城》《荆棘原》《无指针钟镇》《长夜渡口》五个主要国度，各卷既可独立阅读，也能相互印证。</p>
+        </details>
+        <details>
+          <summary>五个国度之间的时间线如何对应？</summary>
+          <p>五个国度的钟楼并不通向同一时刻，但它们共享同一条无名的河与同一次月食。读者可以按任意国度进入，若按《雾锁岭》→《反镜城》→《荆棘原》→《无指针钟镇》→《长夜渡口》的顺序阅读，会更清晰地看到因果的暗线。</p>
+        </details>
+        <details>
+          <summary>是否接受读者投稿？投稿后多久可以得到回复？</summary>
+          <p>长期接受。投稿包括短篇童话、国度设定、人物档案与手绘插图。经初审后通常在十五个工作日内给出回复，采用的作品会进入图南暗黑世界档案库，并在作者授权的前提下陆续公开。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞与收藏数据是实时的吗？</summary>
+          <p>点赞与收藏状态保存在你本地的浏览器中，用于记录你的阅读偏好。再次访问同一页面时，你标记过的角色会保持已收藏状态，点赞数则为你本次点击后的累计显示。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="reveal" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="join-title">推门之前，请留下一个名字</h2>
+        <p>无论你是来读故事的人，还是来写故事的人，图南的门都只认一个条件：愿意在熄灯之后，继续把这段童话走完。你可以加入共创计划，也可以只是订阅一封来自雾锁岭的月信。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="openSubmit">提交共创申请</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <a class="logo" href="#top">
+          <span class="mark"><em>图</em></span>
+          无限欢迎来到<span>暗黑童话世界图南</span>
+        </a>
+        <p>图南工坊致力于以东方笔法重述旧童话，构建可被共同书写的暗黑寓言宇宙。所有国度、人物与事件均为架空设定。</p>
+      </div>
+      <div>
+        <h4>世界设定</h4>
+        <ul>
+          <li><a href="#world">雾锁岭 · 熄灯者山谷</a></li>
+          <li><a href="#world">反镜城 · 玻璃监狱</a></li>
+          <li><a href="#world">荆棘原 · 记忆草木</a></li>
+          <li><a href="#world">无指针钟镇</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>人物与档案</h4>
+        <ul>
+          <li><a href="#characters">熄灯人·温砚</a></li>
+          <li><a href="#characters">镜匠·阮昭</a></li>
+          <li><a href="#characters">补篱人·老阿禾</a></li>
+          <li><a href="#news">档案更新日志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#guide">图南共创指南</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">提交共创申请</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 图南工坊 · 无限欢迎来到暗黑童话世界图南 · 保留所有权利</span>
+      <span>阅读建议年龄 18+ · 内容均为架空设定</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交图南共创申请</h3>
+    <p>请填写以下信息，我们的设定编辑会在十五个工作日内回复。你提交的内容仅用于图南暗黑世界的归档与出版评估。</p>
+    <form id="submitForm">
+      <label for="nameInput">你的笔名或称呼</label>
+      <input id="nameInput" type="text" placeholder="例如：雾中记" required>
+      <label for="realmSelect">意向国度</label>
+      <select id="realmSelect">
+        <option>雾锁岭</option>
+        <option>反镜城</option>
+        <option>荆棘原</option>
+        <option>无指针钟镇</option>
+        <option>长夜渡口</option>
+        <option>零灯书阁</option>
+      </select>
+      <label for="ideaInput">一句话想法</label>
+      <textarea id="ideaInput" placeholder="用一句话写下你想加入的设定、人物或故事线…" required></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="cancelSubmit">稍后再说</button>
+        <button type="submit" class="btn btn-primary">提交申请</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#worldGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterStatus = document.getElementById('filterStatus');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var tagMatch = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var textMatch = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = tagMatch && textMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(!shown){
+      filterStatus.textContent = '未找到匹配“' + (q || currentFilter) + '”的国度设定，换个词试试，或点击“全部”查看完整档案。';
+    }else{
+      filterStatus.textContent = '已展示 ' + shown + ' 条国度设定' + (q ? '，搜索词：' + q : '') + '。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var on = btn.classList.toggle('on');
+      var count = on ? base + 1 : base;
+      btn.textContent = (on ? '♥ ' : '♡ ') + count;
+      showToast(on ? '已为这位角色点亮一盏灯' : '已收回这一盏灯');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏该人物档案' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      showToast('链接已复制，去邀请同好一起推门吧');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, fallback);
+    }else{
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* 投稿弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalClose = document.getElementById('modalClose');
+  var openSubmit = document.getElementById('openSubmit');
+  var cancelSubmit = document.getElementById('cancelSubmit');
+  var submitForm = document.getElementById('submitForm');
+
+  function openModal(){
+    backdrop.classList.add('open');
+    setTimeout(function(){
+      var first = document.getElementById('nameInput');
+      if(first) first.focus();
+    }, 60);
+  }
+  function closeModal(){
+    backdrop.classList.remove('open');
+    if(openSubmit) openSubmit.focus();
+  }
+  openSubmit.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  cancelSubmit.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('open')) closeModal();
+  });
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('nameInput').value.trim();
+    var realm = document.getElementById('realmSelect').value;
+    closeModal();
+    submitForm.reset();
+    showToast(name ? ('已收到「' + name + '」的申请，目标国度：' + realm) : '申请已提交，请留意回复');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }else{
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var spy = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ spy.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
